@@ -5,14 +5,14 @@ import { useContext, useState, useEffect } from "react";
 import { CartContext } from "./CartProvider";
 
 export default function CartIcon() {
-	const { cartItems } = useContext(CartContext);
+	const context = useContext(CartContext);
 	const [isClient, setIsClient] = useState(false);
 
 	useEffect(() => {
 		setIsClient(true);
 	}, []);
 
-	const itemCount = isClient ? cartItems.reduce((total, item) => total + item.quantity, 0) : 0;
+	const itemCount = isClient && context ? context.cartItems.reduce((total, item) => total + item.quantity, 0) : 0;
 
 	return (
 		<Link
