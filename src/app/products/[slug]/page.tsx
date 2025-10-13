@@ -3,7 +3,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import { useState } from "react";
-import { getProductBySlug, getAllProducts } from "@/lib/products";
+import { getProductBySlug } from "@/lib/products";
 import AddToCartButton from "@/components/AddToCartButton";
 
 interface ProductPageProps {
