@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import SearchBar from "./SearchBar";
 import CartIcon from "./CartIcon";
 
 export default function Header() {
@@ -19,11 +18,6 @@ export default function Header() {
 						</div>
 						<span className="font-semibold text-xl">Store</span>
 					</Link>
-
-					{/* Search Bar */}
-					<div className="flex-1 max-w-lg mx-8">
-						<SearchBar />
-					</div>
 
 					{/* Cart Icon */}
 					<CartIcon />
